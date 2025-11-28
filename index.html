@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Estética & Cuidado Personal — Pamela</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+/* ------------------ ESTILOS GENERALES ------------------ */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#faf6fa;color:#222;line-height:1.5}
+img{width:100%;display:block;border-radius:12px}
+
+/* ------------------ HEADER ------------------ */
+header{
+  width:100%;
+  padding:18px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(217,106,158,0.15);
+  position:sticky;
+  top:0;
+  z-index:50;
+}
+header h2{font-size:24px;font-weight:900;color:#D96A9E}
+nav a{
+  margin:0 12px;
+  text-decoration:none;
+  color:#222;
+  font-weight:600;
+  font-size:16px;
+}
+nav a:hover{color:#D96A9E}
+
+/* ------------------ SECCIONES ------------------ */
+section{
+  padding:60px 40px;
+  max-width:1100px;
+  margin:auto;
+}
+h1{font-size:45px;margin-bottom:12px;color:#D96A9E;font-weight:900}
+h2{font-size:32px;margin-bottom:20px;color:#D96A9E;font-weight:800}
+p{font-size:17px;color:#444;margin-bottom:18px}
+
+/* ------------------ HERO ------------------ */
+.hero{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+  padding-top:40px;
+}
+.hero button{
+  background:#D96A9E;
+  color:#fff;
+  padding:12px 26px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+  font-weight:700;
+}
+.hero button:hover{opacity:0.85}
+
+/* ------------------ TARJETAS ------------------ */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:20px;
+}
+.card{
+  background:#fff;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,.06);
+}
+.card h3{
+  font-size:20px;
+  color:#D96A9E;
+  margin-bottom:8px;
+}
+
+/* ------------------ GALERÍA ------------------ */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+.gallery img{height:240px;object-fit:cover}
+
+/* ------------------ FORMULARIO ------------------ */
+form{
+  background:#fff;
+  padding:22px;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,.07);
+  max-width:600px;
+}
+label{font-weight:600}
+input,textarea{
+  width:100%;
+  margin-top:6px;
+  padding:12px;
+  border-radius:8px;
+  border:1px solid #ccc;
+  margin-bottom:12px;
+}
+button.enviar{
+  background:#D96A9E;
+  color:#fff;
+  padding:12px 22px;
+  border:none;
+  border-radius:10px;
+  font-weight:700;
+  cursor:pointer;
+}
+button.enviar:hover{opacity:0.9}
+
+/* ------------------ FOOTER ------------------ */
+footer{
+  text-align:center;
+  padding:20px;
+  color:#666;
+  margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:850px){
+  .hero{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:550px){
+  .gallery{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ------------------ HEADER ------------------ -->
+<header>
+  <h2>Estética Pamela</h2>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#tratamientos">Tratamientos</a>
+    <a href="#productos">Productos</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<!-- ------------------ INICIO ------------------ -->
+<section id="inicio" class="hero">
+  <div>
+    <h1>Tu belleza, nuestro cuidado</h1>
+    <p>Tratamientos profesionales, productos premium y un espacio creado para tu bienestar.</p>
+    <button onclick="location.href='#contacto'">Reservar cita</button>
+  </div>
+  <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=900&auto=format&fit=crop" alt="">
+</section>
+
+<!-- ------------------ SERVICIOS ------------------ -->
+<section id="servicios">
+  <h2>Servicios</h2>
+  <p>Elegí el tratamiento ideal para vos.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Faciales</h3>
+      <p>Limpieza profunda, microdermoabrasión, peeling químico y más.</p>
+    </div>
+    <div class="card">
+      <h3>Corporales</h3>
+      <p>Radiofrecuencia, mesoterapia, presoterapia y modelado.</p>
+    </div>
+    <div class="card">
+      <h3>Depilación & Cejas</h3>
+      <p>Depilación profesional y diseño de cejas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------ TRATAMIENTOS ------------------ -->
+<section id="tratamientos">
+  <h2>Tratamientos destacados</h2>
+
+  <div class="card" style="margin-bottom:18px">
+    <h3>Microdermoabrasión Avanzada</h3>
+    <p>Exfoliación profunda que renueva la piel y mejora la textura.</p>
+  </div>
+
+  <div class="card" style="margin-bottom:18px">
+    <h3>Radiofrecuencia + Mesoterapia</h3>
+    <p>Reducción de flacidez, firmeza y modelado corporal.</p>
+  </div>
+
+  <div class="card">
+    <h3>Diseño de Cejas Profesional</h3>
+    <p>Realza tu mirada con una forma adaptada a tu rostro.</p>
+  </div>
+</section>
+
+<!-- ------------------ PRODUCTOS ------------------ -->
+<section id="productos">
+  <h2>Productos recomendados</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Sérum Vitamina C</h3>
+      <p>Ilumina y protege tu piel.</p>
+    </div>
+
+    <div class="card">
+      <h3>Crema Hidratante</h3>
+      <p>Hidratación intensa por 24 horas.</p>
+    </div>
+
+    <div class="card">
+      <h3>Protector Solar SPF 50</h3>
+      <p>Ligero, no graso y resistente al agua.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------ GALERÍA ------------------ -->
+<section id="galeria">
+  <h2>Galería</h2>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=900" alt="">
+    <img src="https://images.unsplash.com/photo-1560347876-aeef00ee58a1?q=80&w=900" alt="">
+  </div>
+</section>
+
+<!-- ------------------ CONTACTO ------------------ -->
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Consultas, turnos y presupuestos.</p>
+
+  <form>
+    <label>Nombre</label>
+    <input type="text" required>
+
+    <label>Email</label>
+    <input type="email" required>
+
+    <label>Mensaje</label>
+    <textarea rows="5" required></textarea>
+
+    <button class="enviar" type="submit">Enviar</button>
+  </form>
+</section>
+
+<!-- ------------------ FOOTER ------------------ -->
+<footer>
+  Estética Pamela • Todos los derechos reservados<br>
+  Tel: +54 9 11 1234 5678 • Ciudad, Argentina
+</footer>
+
+</body>
+</html>
